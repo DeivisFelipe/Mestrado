@@ -43,6 +43,17 @@ make -j$(nproc)
 sudo make install
 ```
 
+```bash
+sudo apt install autoconf automake libtool g++ python3-pip python3-setuptools python3-dev
+git clone https://github.com/p4lang/behavioral-model.git
+cd behavioral-model
+./autogen.sh
+./configure
+make -j$(nproc)
+sudo make install
+sudo ldconfig
+```
+
 3. Teste se o compilador está funcionando
 
 ```bash
